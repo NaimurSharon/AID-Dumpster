@@ -1,0 +1,2 @@
+INSERT INTO `users` (`id`, `name`, `email`, `email_verified_at`, `role`, `password`, `remember_token`, `created_at`, `updated_at`) VALUES
+(1, 'Admin User', 'admin@example.com', '2025-04-06 13:33:05', 'admin', '$2y$12$fY/KIy1IaS/z4oIXdlGcPuOV7qGe/G03DHvKYbrIf6crHiexrCi.y', NULL, '2025-04-06 13:33:05', '2025-04-06 07:51:13');

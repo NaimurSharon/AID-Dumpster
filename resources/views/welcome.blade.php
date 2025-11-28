@@ -1,0 +1,1 @@
+<img src='https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/8103728/496143_563974.png' style='width:100vw; height:100vh;' class='m-0 p-0'>
